@@ -1,11 +1,3 @@
-## PROGRAM:
- ```
-/*
-Program to implement a Synchronization concept using Java
-Developed by: 
-RegisterNumber:  
-*/
-```
 # Ex.No:5(E) MULTITHREADING -SYNCHRONIZATION
 
 ## QUESTION:
