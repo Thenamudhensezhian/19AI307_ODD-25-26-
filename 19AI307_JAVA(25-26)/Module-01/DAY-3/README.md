@@ -1,41 +1,32 @@
-# Ex.No:1(C) LOOPING STATEMENT
+# Ex.No:1(D) ARRAYS
 
 ## QUESTION:
-Write a Java program to calculate the factorial of a number using a for loop. The factorial of n is the product of all positive integers less than or equal to n.
+Write a Java Program to Find the Average of Array Elements.
 
 ## AIM:
-To write a Java program to calculate the factorial of a number using a for loop. 
+To write a Java Program to Find the Average of Array Elements.
 
 ## ALGORITHM :
-1.	Start the program.
-
+1. Start the program.
 
 2. Import the java.util.Scanner package.
 
-
 3. Read an integer n from the user.
-
 
 4. Initialize factorial to 1.
 
-
 5. Use a loop from 1 to n, multiplying each value with factorial.
 
-
 6. Print the final factorial value and end the program.
-
-
-
-
 
 
 
 ## PROGRAM:
  ```
 /*
-Program to implement a Looping Statement using Java
+Program to implement a Array concept using Java
 Developed by: THENAMUDHEN S
-RegisterNumber:212225040471
+RegisterNumber: 212225040471
 
 
 
@@ -47,17 +38,21 @@ RegisterNumber:212225040471
 ```
 import java.util.Scanner;
 
-public class Factorial {
+public class AverageArray {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
-        int n = scanner.nextInt(); 
-        long factorial = 1; 
-        for (int i = 1; i <= n; i++) {
-            factorial *= i;
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        int sum = 0;
+
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+            sum += arr[i];
         }
 
-        System.out.println("Factorial of " + n + " is: " + factorial);
+        double avg = (double) sum / n;
+        System.out.printf("The average of elements is %.2f\n", avg);
     }
 }
 
@@ -68,12 +63,12 @@ public class Factorial {
 
 
 ## OUTPUT:
-<img width="728" height="348" alt="image" src="https://github.com/user-attachments/assets/302442f5-3d94-46af-a727-f08efcee5def" />
 
+<img width="832" height="587" alt="Screenshot 2025-11-14 082251" src="https://github.com/user-attachments/assets/41d1739f-9cf5-4171-a910-eb76447975b3" />
 
 
 ## RESULT:
+The program successufully writes a Java Program to Find the Average of Array Elements.
 
-The program successfully writes a Java program to calculate the factorial of a number using a for loop. 
 
 
